@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e803af9d835432104ae3bb96feaad39f" label="Loaner Vehicle Catalog" max_length="40" name="x_1487855_loaner_0_loaner_vehicle_catalog" type="collection">
+        <element label="Image" mandatory="true" max_length="40" name="image" type="user_image"/>
+        <element label="Vehicle Model" mandatory="true" max_length="40" name="vehicle_model" type="string"/>
+        <element label="Vehicle Description" mandatory="true" max_length="1000" name="vehicle_description" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Out on Field" sequence="0" value="Out on Field"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="0" value="Maintenance"/>
+                <element inactive_on_update="false" label="Unavailable" value="unavailable"/>
+                <element inactive_on_update="false" label="Available" value="available"/>
+                <element inactive_on_update="false" label="Decommissioned" value="decommissioned"/>
+            </choice>
+        </element>
+        <element label="Vehicle Year" mandatory="true" max_length="40" name="vehicle_year" type="string"/>
+        <element label="Vehicle Make " mandatory="true" max_length="40" name="vehicle_make" type="string"/>
+    </element>
+</database>

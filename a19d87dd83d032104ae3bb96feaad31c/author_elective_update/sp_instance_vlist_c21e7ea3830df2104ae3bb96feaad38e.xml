@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance_vlist">
+    <sp_instance_vlist action="DELETE">
+        <active>true</active>
+        <advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+        <async_load>false</async_load>
+        <async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+        <async_load_trigger>viewport</async_load_trigger>
+        <class_name/>
+        <color>primary</color>
+        <css/>
+        <display_field>short_description</display_field>
+        <field_list>active,request,request.order</field_list>
+        <filter table="sc_req_item">cat_item=91d4431683dc72104ae3bb96feaad34f^ORcat_item=575c7b3c83a472104ae3bb96feaad3a4^active=true^approval=requested^stageLIKE^EQ<item display_table="sc_cat_item" display_value="Request Loaner Vehicle" endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="false" value="91d4431683dc72104ae3bb96feaad34f"/>
+            <item display_table="sc_cat_item" display_value="Return Reschedule " endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="true" value="575c7b3c83a472104ae3bb96feaad3a4"/>
+            <item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item display_value="Requested" endquery="false" field="approval" goto="false" newquery="false" operator="=" or="false" value="requested"/>
+            <item display_value="-- None --" endquery="false" field="stage" goto="false" newquery="false" operator="LIKE" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <glyph>clock-o</glyph>
+        <id/>
+        <maximum_entries>5</maximum_entries>
+        <order>1</order>
+        <order_by/>
+        <order_direction>asc</order_direction>
+        <placeholder_dimensions>{&#13;	"mobile": {&#13;		"height": "250px",&#13;		"width": "100%"&#13;	},&#13;	"desktop": {&#13;		"height": "250px",&#13;		"width": "100%"&#13;	},&#13;	"tablet": {&#13;		"height": "250px",&#13;		"width": "100%"&#13;	}&#13;}</placeholder_dimensions>
+        <placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+        <placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+        <preserve_placeholder_size>false</preserve_placeholder_size>
+        <roles/>
+        <short_description/>
+        <size>xs</size>
+        <sp_column display_value="3">447531c183c9f2104ae3bb96feaad3a9</sp_column>
+        <sp_page display_value="my_requests">4ab7a3a5875023000f220cf888cb0bec</sp_page>
+        <sp_widget display_value="Simple List">5b255672cb03020000f8d856634c9c28</sp_widget>
+        <sys_class_name>sp_instance_vlist</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-12 20:53:12</sys_created_on>
+        <sys_id>c21e7ea3830df2104ae3bb96feaad38e</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sp_instance_vlist_c21e7ea3830df2104ae3bb96feaad38e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 17:58:42</sys_updated_on>
+        <table>sc_req_item</table>
+        <title/>
+        <url/>
+        <widget_parameters><![CDATA[{
+	"always_show": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"panel_body_height": {
+		"value": "",
+		"displayValue": ""
+	},
+	"image_field": {
+		"value": "assigned_to",
+		"displayValue": "assigned_to"
+	},
+	"secondary_fields": {
+		"value": "number,stage",
+		"displayValue": "number,stage"
+	},
+	"list_page": {
+		"value": "",
+		"displayValue": ""
+	},
+	"hide_footer": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"view": {
+		"value": "",
+		"displayValue": ""
+	},
+	"disable_record_watcher": {
+		"value": "",
+		"displayValue": ""
+	},
+	"filter_acls": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"rounded_images": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]></widget_parameters>
+    </sp_instance_vlist>
+    <sys_translated_text action="DELETE" query="documentkey=c21e7ea3830df2104ae3bb96feaad38e"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sp_instance_vlist_c21e7ea3830df2104ae3bb96feaad38e</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance_vlist"&gt;&lt;sp_instance_vlist action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_placeholder_dimensions&gt;false&lt;/advanced_placeholder_dimensions&gt;&lt;async_load&gt;false&lt;/async_load&gt;&lt;async_load_device_type&gt;desktop,tablet,mobile&lt;/async_load_device_type&gt;&lt;async_load_trigger&gt;viewport&lt;/async_load_trigger&gt;&lt;class_name/&gt;&lt;color&gt;primary&lt;/color&gt;&lt;css/&gt;&lt;display_field&gt;short_description&lt;/display_field&gt;&lt;field_list&gt;active,request,request.order&lt;/field_list&gt;&lt;filter table="sc_req_item"&gt;cat_item=91d4431683dc72104ae3bb96feaad34f^ORcat_item=575c7b3c83a472104ae3bb96feaad3a4^active=true^approval=requested^stageLIKE^EQ&lt;item display_table="sc_cat_item" display_value="Request Loaner Vehicle" endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="false" value="91d4431683dc72104ae3bb96feaad34f"/&gt;&lt;item display_table="sc_cat_item" display_value="Return Reschedule " endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="true" value="575c7b3c83a472104ae3bb96feaad3a4"/&gt;&lt;item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;item display_value="Requested" endquery="false" field="approval" goto="false" newquery="false" operator="=" or="false" value="requested"/&gt;&lt;item display_value="-- None --" endquery="false" field="stage" goto="false" newquery="false" operator="LIKE" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter&gt;&lt;glyph&gt;clock-o&lt;/glyph&gt;&lt;id/&gt;&lt;maximum_entries&gt;5&lt;/maximum_entries&gt;&lt;order&gt;1&lt;/order&gt;&lt;order_by/&gt;&lt;order_direction&gt;asc&lt;/order_direction&gt;&lt;placeholder_dimensions&gt;{&amp;#13;	"mobile": {&amp;#13;		"height": "250px",&amp;#13;		"width": "100%"&amp;#13;	},&amp;#13;	"desktop": {&amp;#13;		"height": "250px",&amp;#13;		"width": "100%"&amp;#13;	},&amp;#13;	"tablet": {&amp;#13;		"height": "250px",&amp;#13;		"width": "100%"&amp;#13;	}&amp;#13;}&lt;/placeholder_dimensions&gt;&lt;placeholder_dimensions_script&gt;&lt;![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]&gt;&lt;/placeholder_dimensions_script&gt;&lt;placeholder_template&gt;&amp;lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&amp;lt;div ng-if="options.maxRowCount === 10"&amp;gt;&amp;lt;/div&amp;gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&amp;gt;
+	&amp;lt;div class="skeleton-container"&amp;gt;
+	&amp;lt;!-- Header Skeleton --&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-header"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;!-- Body Skeleton --&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line small"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line medium"&amp;gt;&amp;lt;/div&amp;gt;
+&amp;lt;/div&amp;gt;&lt;/placeholder_template&gt;&lt;preserve_placeholder_size&gt;false&lt;/preserve_placeholder_size&gt;&lt;roles/&gt;&lt;short_description/&gt;&lt;size&gt;xs&lt;/size&gt;&lt;sp_column display_value="3"&gt;447531c183c9f2104ae3bb96feaad3a9&lt;/sp_column&gt;&lt;sp_page display_value="my_requests"&gt;4ab7a3a5875023000f220cf888cb0bec&lt;/sp_page&gt;&lt;sp_widget display_value="Simple List"&gt;5b255672cb03020000f8d856634c9c28&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance_vlist&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-12 20:53:12&lt;/sys_created_on&gt;&lt;sys_id&gt;c21e7ea3830df2104ae3bb96feaad38e&lt;/sys_id&gt;&lt;sys_mod_count&gt;31&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0"&gt;a19d87dd83d032104ae3bb96feaad31c&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Loaner Vehicle Request and Inventory"&gt;a19d87dd83d032104ae3bb96feaad31c&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_vlist_c21e7ea3830df2104ae3bb96feaad38e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-12-23 17:58:42&lt;/sys_updated_on&gt;&lt;table&gt;sc_req_item&lt;/table&gt;&lt;title/&gt;&lt;url/&gt;&lt;widget_parameters&gt;&lt;![CDATA[{
+	"always_show": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"panel_body_height": {
+		"value": "",
+		"displayValue": ""
+	},
+	"image_field": {
+		"value": "assigned_to",
+		"displayValue": "assigned_to"
+	},
+	"secondary_fields": {
+		"value": "number,stage",
+		"displayValue": "number,stage"
+	},
+	"list_page": {
+		"value": "",
+		"displayValue": ""
+	},
+	"hide_footer": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"view": {
+		"value": "",
+		"displayValue": ""
+	},
+	"disable_record_watcher": {
+		"value": "",
+		"displayValue": ""
+	},
+	"filter_acls": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"rounded_images": {
+		"value": "",
+		"displayValue": ""
+	}
+}]]&gt;&lt;/widget_parameters&gt;&lt;/sp_instance_vlist&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=c21e7ea3830df2104ae3bb96feaad38e"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1084376967</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>8eb77c28830e32104ae3bb96feaad390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-23 17:58:42</sys_created_on>
+        <sys_id>ad5fd5b48306b2104ae3bb96feaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b4c5d01fa0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 17:58:42</sys_updated_on>
+        <type>Instance of Simple List</type>
+        <update_guid>255fd5b4a906b21094a40827cf9f116b</update_guid>
+        <update_guid_history>255fd5b4a906b21094a40827cf9f116b:-1084376967,979e1974fe06b2105cef2639a1bf023b:375251311,8fbd55349b06b21077a307d9e050c1ab:-1116614207,8aadddf03f06b21091c13ee8cb376aa2:2132314626,9d6d5df03c06b210ecdc38384e137901:1636840175,7b3d59f04b06b210016cc2e9852f8371:783430317,f8a37c3c5b02b210e766b5f9a0723df1:-1424014527,a01a87a3934df210c3a04f3b35338c3e:-1685646705,91794f637c4df21045c1bc9905974e56:408085463,cd290b63754df2109e74e3a7f96cd6e6:-1150047306,fbb84363e14df210a7665d41fbba09c0:-542565393,9c884b23a84df2101f4e7d5553e3a880:1356997133,0e484723a84df2102736e7dc46813c0a:493315600,155747aff50df2109ee628e384b904d2:-1016324620,64f68baf2a0df210ff51aead2bffe60d:-1691440783,68768f6fed0df210effc403c5769f7bb:-221045619,0c56cb6f350df2107a8d1feb492ae2c6:615670831,da46cb6f9f0df2104e59ab96f035d018:-2041638927,94f5c36fb40df2104508ae8c62a0fda9:-1283668658,6925c32f840df21021a26021f1a86216:-882447602,12d40feb0d0df210e3df2864030e7033:992294240,3eb44beb470df21006cc953a0c831a17:-13211762,96844ba73b0df210516371e2df609824:-1179290278,a424cbabb50df210627024632af4530e:338132674,7df30bab220df210735042daa03ba239:460420866,ffc20ba36d0df2101d808418097925f7:-476243469,fda287ef9cc9f210a6a4bf1067d08088:236266044,f4400b67fb0df210f2c4080d7caf7cf3:-1225261825,0bbfba27940df210f65781eb691fb890:-364060767,9a8ef6e3a50df210136079a9733b333e:-1122896119,3a7e36e3590df210dffec134a9989b50:333967818,ca1e7ea3d20df2106d5f259423f99a8f:-1798817194</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3c70edf48306b2104ae3bb96feaad3cf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-23 18:03:34</sys_created_on>
+        <sys_db_object display_value="" name="sp_instance_vlist">sp_instance_vlist</sys_db_object>
+        <sys_id>1ed11038ef5947489ce9925ace753c90</sys_id>
+        <sys_metadata>c21e7ea3830df2104ae3bb96feaad38e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sp_instance_vlist_c21e7ea3830df2104ae3bb96feaad38e</sys_update_name>
+        <sys_update_version display_value="sp_instance_vlist_c21e7ea3830df2104ae3bb96feaad38e">ad5fd5b48306b2104ae3bb96feaad36b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 18:03:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

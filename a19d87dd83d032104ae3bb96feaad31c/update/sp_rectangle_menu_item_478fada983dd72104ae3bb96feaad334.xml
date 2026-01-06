@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_rectangle_menu_item">
+    <sp_rectangle_menu_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <color>default</color>
+        <condition>gs.getUser().isMemberOf('4930555083e872104ae3bb96feaad39c') || gs.getUser().isMemberOf('9aa0d99c83a872104ae3bb96feaad306') || gs.getUser().isMemberOf('42fe4d1083e872104ae3bb96feaad391') || gs.getUser().isMemberOf('da07941a83a032104ae3bb96feaad3af') </condition>
+        <display_1/>
+        <display_2/>
+        <display_date/>
+        <filter/>
+        <glyph>empty</glyph>
+        <hint/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <label>Adams Hill Employees Portal</label>
+        <order>100</order>
+        <record_script/>
+        <sc_cat_item/>
+        <sc_category/>
+        <short_description/>
+        <sp_page/>
+        <sp_rectangle_menu display_value="Adams Hill Header Menu">da6f2da983dd72104ae3bb96feaad392</sp_rectangle_menu>
+        <sp_rectangle_menu_item/>
+        <sys_class_name>sp_rectangle_menu_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 20:19:34</sys_created_on>
+        <sys_id>478fada983dd72104ae3bb96feaad334</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Adams Hill Employees Portal</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sp_rectangle_menu_item_478fada983dd72104ae3bb96feaad334</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-24 19:15:09</sys_updated_on>
+        <table/>
+        <type>url</type>
+        <url>/ahep</url>
+        <url_target/>
+    </sp_rectangle_menu_item>
+    <sys_translated_text action="delete_multiple" query="documentkey=478fada983dd72104ae3bb96feaad334"/>
+</record_update>

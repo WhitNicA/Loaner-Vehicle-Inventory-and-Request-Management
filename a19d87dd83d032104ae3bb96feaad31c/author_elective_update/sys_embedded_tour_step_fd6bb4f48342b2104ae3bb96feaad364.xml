@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_step">
+    <sys_embedded_tour_step action="DELETE">
+        <action>false</action>
+        <action_event>next</action_event>
+        <action_target/>
+        <action_target_ref display_value="xpath">bd6bb4f48342b2104ae3bb96feaad362</action_target_ref>
+        <active>true</active>
+        <content><![CDATA[This report shows the current number of unclaimed vehicle servicing records. ]]></content>
+        <guide display_value="Adams Hill Tour">4e44f47c8302b2104ae3bb96feaad331</guide>
+        <implicit>false</implicit>
+        <link/>
+        <name/>
+        <options>{"url":"/ahep?id=ahep_hompage"}</options>
+        <order>9</order>
+        <placement>bottom</placement>
+        <skippable>false</skippable>
+        <step_type>step</step_type>
+        <sys_class_name>sys_embedded_tour_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-23 15:21:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fd6bb4f48342b2104ae3bb96feaad364</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sys_embedded_tour_step_fd6bb4f48342b2104ae3bb96feaad364</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 15:51:08</sys_updated_on>
+        <target/>
+        <target_ref display_value="xpath">bd6bb4f48342b2104ae3bb96feaad362</target_ref>
+        <title/>
+        <ui_version>dynamic</ui_version>
+        <view/>
+        <window>ahep</window>
+    </sys_embedded_tour_step>
+    <sys_translated_text action="DELETE" query="documentkey=fd6bb4f48342b2104ae3bb96feaad364"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sys_embedded_tour_step_fd6bb4f48342b2104ae3bb96feaad364</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_embedded_tour_step"&gt;&lt;sys_embedded_tour_step action="INSERT_OR_UPDATE"&gt;&lt;action&gt;false&lt;/action&gt;&lt;action_event&gt;next&lt;/action_event&gt;&lt;action_target/&gt;&lt;action_target_ref display_value="xpath"&gt;bd6bb4f48342b2104ae3bb96feaad362&lt;/action_target_ref&gt;&lt;active&gt;true&lt;/active&gt;&lt;content&gt;&lt;![CDATA[This report shows the current number of unclaimed vehicle servicing records. ]]&gt;&lt;/content&gt;&lt;guide display_value="Adams Hill Tour"&gt;4e44f47c8302b2104ae3bb96feaad331&lt;/guide&gt;&lt;implicit&gt;false&lt;/implicit&gt;&lt;link/&gt;&lt;name/&gt;&lt;options&gt;{"url":"/ahep?id=ahep_hompage"}&lt;/options&gt;&lt;order&gt;9&lt;/order&gt;&lt;placement&gt;bottom&lt;/placement&gt;&lt;skippable&gt;false&lt;/skippable&gt;&lt;step_type&gt;step&lt;/step_type&gt;&lt;sys_class_name&gt;sys_embedded_tour_step&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-12-23 15:21:42&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fd6bb4f48342b2104ae3bb96feaad364&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0"&gt;a19d87dd83d032104ae3bb96feaad31c&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Loaner Vehicle Request and Inventory"&gt;a19d87dd83d032104ae3bb96feaad31c&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_embedded_tour_step_fd6bb4f48342b2104ae3bb96feaad364&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-12-23 15:51:08&lt;/sys_updated_on&gt;&lt;target/&gt;&lt;target_ref display_value="xpath"&gt;bd6bb4f48342b2104ae3bb96feaad362&lt;/target_ref&gt;&lt;title/&gt;&lt;ui_version&gt;dynamic&lt;/ui_version&gt;&lt;view/&gt;&lt;window&gt;ahep&lt;/window&gt;&lt;/sys_embedded_tour_step&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=fd6bb4f48342b2104ae3bb96feaad364"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>357085701</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>8eb77c28830e32104ae3bb96feaad390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-23 15:51:08</sys_created_on>
+        <sys_id>412245308382b2104ae3bb96feaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b4be838cb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 15:51:08</sys_updated_on>
+        <type>Guided Tour Step</type>
+        <update_guid>c52245306182b2108a4066279d25016a</update_guid>
+        <update_guid_history>c52245306182b2108a4066279d25016a:357085701,11a1c9fc6f42b210cc6a69b899201928:7458854,b59149fc3c42b2101201cf08af938d67:357085701,f16bb4f4a842b210bd10d415df79f366:7458854</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-23 15:51:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_embedded_tour_step">sys_embedded_tour_step</sys_db_object>
+        <sys_id>2cae107409594b8da3c8610ec9665c09</sys_id>
+        <sys_metadata>fd6bb4f48342b2104ae3bb96feaad364</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sys_embedded_tour_step_fd6bb4f48342b2104ae3bb96feaad364</sys_update_name>
+        <sys_update_version display_value="sys_embedded_tour_step_fd6bb4f48342b2104ae3bb96feaad364">412245308382b2104ae3bb96feaad36b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-23 15:51:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

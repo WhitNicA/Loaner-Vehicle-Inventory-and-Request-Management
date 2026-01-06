@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Import On Demand">000b1c72834632104ae3bb96feaad38f</sc_cat_item>
+        <sc_category display_value="Import On Demand">536d9c36834632104ae3bb96feaad3bd</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-29 18:19:14</sys_created_on>
+        <sys_id>389d5076834632104ae3bb96feaad3ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Import On Demand.Import On Demand</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sc_cat_item_category_389d5076834632104ae3bb96feaad3ac</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-29 18:19:14</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sc_cat_item_category_389d5076834632104ae3bb96feaad3ac</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Import On Demand">000b1c72834632104ae3bb96feaad38f</sc_cat_item><sc_category display_value="Import On Demand">536d9c36834632104ae3bb96feaad3bd</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-29 18:19:14</sys_created_on><sys_id>389d5076834632104ae3bb96feaad3ac</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Import On Demand.Import On Demand</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope><sys_update_name>sc_cat_item_category_389d5076834632104ae3bb96feaad3ac</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-29 18:19:14</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>-1627713335</payload_hash>
+        <record_name>Import On Demand.Import On Demand</record_name>
+        <reverted_from/>
+        <source>6f086362834232104ae3bb96feaad384</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-29 18:19:14</sys_created_on>
+        <sys_id>749d5076834632104ae3bb96feaad3b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b6b55f70c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-29 18:19:14</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>f89d5076ac463210ad95f417360ac9af</update_guid>
+        <update_guid_history>f89d5076ac463210ad95f417360ac9af:-1627713335</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Import On Demand.Import On Demand">1b559d07838e72104ae3bb96feaad394</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-30 17:01:27</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>5225ed249d2740f99f0d5eee1f7243b1</sys_id>
+        <sys_metadata>389d5076834632104ae3bb96feaad3ac</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Import On Demand.Import On Demand</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_389d5076834632104ae3bb96feaad3ac</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_389d5076834632104ae3bb96feaad3ac">749d5076834632104ae3bb96feaad3b0</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-30 17:01:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

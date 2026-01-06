@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="taxonomy">
+    <taxonomy action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Unified taxonomy that contains employee-centric topics for help content</description>
+        <managers display_value="All content taxonomy managers">aff6b7abc3453010069aec4b7d40dd4e</managers>
+        <name>Adams Hill Employees</name>
+        <sys_class_name>taxonomy</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-15 20:25:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8f4470d683f532104ae3bb96feaad37a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Adams Hill Employees</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>taxonomy_8f4470d683f532104ae3bb96feaad37a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-15 20:25:50</sys_updated_on>
+    </taxonomy>
+    <sys_translated_text action="delete_multiple" query="documentkey=8f4470d683f532104ae3bb96feaad37a"/>
+</record_update>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-29 17:04:48</sys_created_on>
+        <sys_id>5fd32311839432104ae3bb96feaad3ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1487855_loaner_0_loaner_vehicle_catalog.x_1487855_loaner_0.lva_user</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_security_acl display_value="x_1487855_loaner_0_loaner_vehicle_catalog">1bd32311839432104ae3bb96feaad3a8</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_5fd32311839432104ae3bb96feaad3ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-29 17:04:48</sys_updated_on>
+        <sys_user_role display_value="x_1487855_loaner_0.lva_user" name="x_1487855_loaner_0.lva_user">e99d87dd83d032104ae3bb96feaad323</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sys_security_acl_role_5fd32311839432104ae3bb96feaad3ab</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-29 17:04:48</sys_created_on><sys_id>5fd32311839432104ae3bb96feaad3ab</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1487855_loaner_0_loaner_vehicle_catalog.x_1487855_loaner_0.lva_user</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope><sys_security_acl display_value="x_1487855_loaner_0_loaner_vehicle_catalog">1bd32311839432104ae3bb96feaad3a8</sys_security_acl><sys_update_name>sys_security_acl_role_5fd32311839432104ae3bb96feaad3ab</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-29 17:04:48</sys_updated_on><sys_user_role display_value="x_1487855_loaner_0.lva_user" name="x_1487855_loaner_0.lva_user">e99d87dd83d032104ae3bb96feaad323</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-13474484</payload_hash>
+        <record_name>x_1487855_loaner_0_loaner_vehicle_catalog.x_1487855_loaner_0.lva_user</record_name>
+        <reverted_from/>
+        <source>85706f99835432104ae3bb96feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-29 17:04:48</sys_created_on>
+        <sys_id>1fd32311839432104ae3bb96feaad3ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199966f1e2d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-29 17:04:48</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>93d32311d29432104cb3d68c4ee206ae</update_guid>
+        <update_guid_history>93d32311d29432104cb3d68c4ee206ae:-13474484</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1487855_loaner_0_loaner_vehicle_catalog.x_1487855_loaner_0.lva_user">8964d05683a032104ae3bb96feaad356</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 14:47:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>6cc130f352c94a968c54825d40912444</sys_id>
+        <sys_metadata>5fd32311839432104ae3bb96feaad3ab</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1487855_loaner_0_loaner_vehicle_catalog.x_1487855_loaner_0.lva_user</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent display_value="x_1487855_loaner_0_loaner_vehicle_catalog">1bd32311839432104ae3bb96feaad3a8</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_5fd32311839432104ae3bb96feaad3ab</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_5fd32311839432104ae3bb96feaad3ab">1fd32311839432104ae3bb96feaad3ae</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 14:47:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

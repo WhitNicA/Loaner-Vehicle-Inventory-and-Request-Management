@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_portal">
+    <sp_portal action="DELETE">
+        <alternate_portal/>
+        <communication_channels/>
+        <css_variables/>
+        <dark_theme/>
+        <default>false</default>
+        <embeddable_macroponents/>
+        <enable_ais>false</enable_ais>
+        <enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+        <enable_embeddables>false</enable_embeddables>
+        <enable_favorites>false</enable_favorites>
+        <hide_portal_name>false</hide_portal_name>
+        <homepage display_value="ah">4b0307c8832db2104ae3bb96feaad3cb</homepage>
+        <icon/>
+        <inactive>false</inactive>
+        <kb_knowledge_base/>
+        <kb_knowledge_page/>
+        <login_page/>
+        <logo/>
+        <logo_alt_text>Adams Hill Employees Portal </logo_alt_text>
+        <notfound_page/>
+        <quick_start_config/>
+        <rtl_enabled>false</rtl_enabled>
+        <sc_catalog/>
+        <sc_catalog_page/>
+        <sc_category_page/>
+        <search_application/>
+        <search_results_configuration/>
+        <sp_chat_queue/>
+        <sp_rectangle_menu display_value="AHEC Employee Center Menu">132808c8831172104ae3bb96feaad3c9</sp_rectangle_menu>
+        <sys_class_name>sp_portal</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-26 20:43:42</sys_created_on>
+        <sys_id>77a1c744832db2104ae3bb96feaad332</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Adams Hill Employees Portal 2 </sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sp_portal_77a1c744832db2104ae3bb96feaad332</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-26 20:56:31</sys_updated_on>
+        <theme display_value="La Jolla">a7a6e78277002300a6e592718a10617a</theme>
+        <title>Adams Hill Employees Portal 2 </title>
+        <ts_index_group/>
+        <url_suffix>ahep2</url_suffix>
+    </sp_portal>
+    <sys_translated_text action="DELETE" query="documentkey=77a1c744832db2104ae3bb96feaad332"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sp_portal_77a1c744832db2104ae3bb96feaad332</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_portal"><sp_portal action="INSERT_OR_UPDATE"><alternate_portal/><communication_channels/><css_variables/><dark_theme/><default>false</default><embeddable_macroponents/><enable_ais>false</enable_ais><enable_certificate_based_authentication>false</enable_certificate_based_authentication><enable_embeddables>false</enable_embeddables><enable_favorites>false</enable_favorites><hide_portal_name>false</hide_portal_name><homepage display_value="ah">4b0307c8832db2104ae3bb96feaad3cb</homepage><icon/><inactive>false</inactive><kb_knowledge_base/><kb_knowledge_page/><login_page/><logo/><logo_alt_text>Adams Hill Employees Portal </logo_alt_text><notfound_page/><quick_start_config/><rtl_enabled>false</rtl_enabled><sc_catalog/><sc_catalog_page/><sc_category_page/><search_application/><search_results_configuration/><sp_chat_queue/><sp_rectangle_menu display_value="AHEC Employee Center Menu">132808c8831172104ae3bb96feaad3c9</sp_rectangle_menu><sys_class_name>sp_portal</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-26 20:43:42</sys_created_on><sys_id>77a1c744832db2104ae3bb96feaad332</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Adams Hill Employees Portal 2 </sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope><sys_update_name>sp_portal_77a1c744832db2104ae3bb96feaad332</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-26 20:56:31</sys_updated_on><theme display_value="La Jolla">a7a6e78277002300a6e592718a10617a</theme><title>Adams Hill Employees Portal 2 </title><ts_index_group/><url_suffix>ahep2</url_suffix></sp_portal><sys_translated_text action="delete_multiple" query="documentkey=77a1c744832db2104ae3bb96feaad332"/></record_update>]]></payload>
+        <payload_hash>1827737960</payload_hash>
+        <record_name>Adams Hill Employees Portal 2 </record_name>
+        <reverted_from/>
+        <source>3c8a238a83d572104ae3bb96feaad3b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-26 20:56:31</sys_created_on>
+        <sys_id>c315038c832db2104ae3bb96feaad339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ac1f41a020000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-26 20:56:31</sys_updated_on>
+        <type>Service Portal</type>
+        <update_guid>4b15038c722db210eba275fad33e0438</update_guid>
+        <update_guid_history>4b15038c722db210eba275fad33e0438:1827737960,e1628788f42db21008857cd1a40dce7c:-729702266,e32283889d2db210b1e2962b7c71d795:1327010669</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Adams Hill Employees Portal 2 ">7e2103ec83b532104ae3bb96feaad3f1</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-10 20:11:57</sys_created_on>
+        <sys_db_object display_value="" name="sp_portal">sp_portal</sys_db_object>
+        <sys_id>358048465a034eea8c78353e8451c284</sys_id>
+        <sys_metadata>77a1c744832db2104ae3bb96feaad332</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Adams Hill Employees Portal 2 </sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sp_portal_77a1c744832db2104ae3bb96feaad332</sys_update_name>
+        <sys_update_version display_value="sp_portal_77a1c744832db2104ae3bb96feaad332">c315038c832db2104ae3bb96feaad339</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-10 20:11:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

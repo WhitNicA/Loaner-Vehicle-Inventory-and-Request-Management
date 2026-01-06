@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>member of loaner vehicle delivery team</description>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1487855_loaner_0.loaner delivery team</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>loaner_delivery_team </suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-20 18:24:05</sys_created_on>
+        <sys_id>a368af8683d572104ae3bb96feaad3f4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_1487855_loaner_0.loaner delivery team</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_update_name>sys_user_role_a368af8683d572104ae3bb96feaad3f4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-20 18:25:54</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</application>
+        <file_path/>
+        <instance_id>eb1fafdfdb123d50b1eb9027c596197c</instance_id>
+        <instance_name>dev210246</instance_name>
+        <name>sys_user_role_a368af8683d572104ae3bb96feaad3f4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>member of loaner vehicle delivery team</description><elevated_privilege>false</elevated_privilege><grantable>true</grantable><includes_roles/><name>x_1487855_loaner_0.loaner delivery team</name><scoped_admin>false</scoped_admin><suffix>loaner_delivery_team </suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 18:24:05</sys_created_on><sys_id>a368af8683d572104ae3bb96feaad3f4</sys_id><sys_mod_count>2</sys_mod_count><sys_name>x_1487855_loaner_0.loaner delivery team</sys_name><sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package><sys_policy/><sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope><sys_update_name>sys_user_role_a368af8683d572104ae3bb96feaad3f4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 18:25:54</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>-1940070521</payload_hash>
+        <record_name>x_1487855_loaner_0.loaner delivery team</record_name>
+        <reverted_from/>
+        <source>c655eb8283d572104ae3bb96feaad3c1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-20 18:25:54</sys_created_on>
+        <sys_id>e219ab4683d572104ae3bb96feaad3bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19aa2840de80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-20 18:25:54</sys_updated_on>
+        <type>Role</type>
+        <update_guid>6a19ab46e1d57210974c6070b80cadbc</update_guid>
+        <update_guid_history>6a19ab46e1d57210974c6070b80cadbc:-1940070521,d4f86bc699d572103e0adec9c8324b28:-1265048160,4cb823c661d57210d1f500fefcd8d632:1822630016</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1487855_loaner_0.loaner delivery team">bfc9af0a83d572104ae3bb96feaad380</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-20 18:29:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>43b204f0e4e74dfdae1fc76bf3ad1a69</sys_id>
+        <sys_metadata>a368af8683d572104ae3bb96feaad3f4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1487855_loaner_0.loaner delivery team</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1487855_loaner_0">a19d87dd83d032104ae3bb96feaad31c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">a19d87dd83d032104ae3bb96feaad31c</sys_scope>
+        <sys_scope_delete display_value="">3a71d32a4e744cae9a043c0ca6cd5c09</sys_scope_delete>
+        <sys_update_name>sys_user_role_a368af8683d572104ae3bb96feaad3f4</sys_update_name>
+        <sys_update_version display_value="sys_user_role_a368af8683d572104ae3bb96feaad3f4">e219ab4683d572104ae3bb96feaad3bd</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-20 18:29:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
